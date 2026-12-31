@@ -1,0 +1,61 @@
+% Compile with XeLaTeX or Tectonic.
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=15mm]{geometry}
+\usepackage{xcolor,hyperref}
+\definecolor{ink}{HTML}{182C44}
+\definecolor{sea}{HTML}{145893}
+\hypersetup{colorlinks=true,urlcolor=sea,pdftitle={Mohammed Taabish A},pdfauthor={Mohammed Taabish A}}
+\pagestyle{empty}
+\setlength\parindent{0pt}
+\renewcommand{\familydefault}{\sfdefault}
+\newcommand{\sect}[1]{\par\vspace{9pt}\noindent{\color{sea}\bfseries\fontsize{11}{13}\selectfont\MakeUppercase{#1}}\hspace{9pt}{\color{sea!30}\leaders\hrule height 3.6pt depth -3pt\hfill\kern0pt}\par\vspace{4pt}}
+\newcommand{\entry}[2]{\par\vspace{4pt}\textbf{#1}\hfill {\normalsize #2}\par}
+\newcommand{\point}[1]{\par\hangindent=12pt\makebox[12pt][l]{\color{sea}\textbullet}#1\par}
+\newcommand{\demo}[1]{\href{https://#1/}{Live demo}}
+\newcommand{\sep}{\enspace{\color{sea!50}\textbar}\enspace}
+\begin{document}
+\color{ink}\raggedright\fontsize{10.5}{13.2}\selectfont
+{\fontsize{25}{29}\selectfont\bfseries Mohammed Taabish A}\par\vspace{2pt}
+{\color{sea}\fontsize{13}{16}\selectfont\bfseries AI \& Full Stack Developer\par}\vspace{5pt}
+Coimbatore, Tamil Nadu\sep\href{tel:+917708881529}{+91 77088 81529}\sep\href{mailto:Mohammedtaabisha@gmail.com}{Mohammedtaabisha@gmail.com}\par
+\href{https://www.linkedin.com/in/mohammed-taabish/}{linkedin.com/in/mohammed-taabish}\sep\href{https://github.com/TaabishDev}{github.com/TaabishDev}\sep\href{https://taabishdev.github.io/ai-fullstack-portfolio/}{Portfolio}\par
+\vspace{7pt}
+M.Sc. Information Technology student and hackathon winner building web and mobile apps with React, React Native and Node.js. AI projects include flash flood risk mapping and browser-based computer vision.
+\sect{Technical Skills}
+\makebox[123pt][l]{\textbf{Programming}}Python, JavaScript, HTML, CSS\par
+\makebox[123pt][l]{\textbf{AI and machine learning}}scikit-learn, TensorFlow, TensorFlow.js, PyTorch, Keras, OpenCV\par
+\makebox[123pt][l]{\textbf{Full stack}}React, React Native, Node.js, Express.js, MongoDB, MySQL\par
+\makebox[123pt][l]{\textbf{Blockchain}}Solidity, Ethereum, Remix IDE, MetaMask\par
+\makebox[123pt][l]{\textbf{Developer tools}}Git, GitHub, VS Code
+\sect{Experience}
+\textbf{Blockchain Developer Intern}\sep Marma Fintech Private Limited \hfill Apr 2026 to May 2026\par
+\point{Connected the React Native client to a Node.js and Express.js API backed by MongoDB.}
+\point{Developed and deployed Ethereum smart contracts in Solidity using Remix IDE.}
+\sect{Projects}
+\entry{FloodGuard (Flash Flood Risk Mapping)}{\href{https://github.com/TaabishDev/Hyperlocal-Intelligence-for-Flash-Flood-Prediction-Risk--Response}{GitHub}\sep \demo{www.techmavericks.me}}
+This team prototype uses 17 features to estimate flood risk in Wayanad, Kerala. A React map shows the factors driving predictions from Random Forest, XGBoost and logistic regression models.
+\entry{SafeNest AI (Postpartum Care Companion)}{\href{https://github.com/TaabishDev/safenest-ai}{GitHub}\sep \demo{www.safe-nest.dev}}
+The team paired a voice assistant with a React and Firebase timeline so parents can log feeds, track sleep and set medication reminders.
+\entry{Real-Time Focus Monitor (Chrome Extension)}{TensorFlow.js, JavaScript}
+Uses computer vision in the browser to estimate student engagement from visual cues during online classes.
+\entry{Smart Roads (Traffic and Logistics)}{\href{https://github.com/TaabishDev/smart-roads}{GitHub}\sep \demo{smartroadskju11.netlify.app}}
+The team used JavaScript and Leaflet to map delivery routes and show traffic forecasts. A service worker caches app files for offline access.
+\entry{BlockchainBank (Mobile Banking App)}{React Native, Solidity, MetaMask}
+Built a mobile banking app with MetaMask wallet integration so users can deposit funds, transfer money, withdraw funds and check balances through Ethereum smart contracts.
+\sect{Education}
+\textbf{M.Sc. Information Technology} (in progress) \hfill CGPA 7.5\par
+Sri Krishna Arts and Science College\par
+\entry{B.Sc. Computer Technology with Blockchain \& Distributed Computing}{CGPA 6.9}
+Rathinam College of Arts \& Science
+\sect{Certifications and Publication}
+Gen AI Basics: How LLMs Work, Duke University, Coursera\par
+Oracle Certified Foundation Associate\par
+AR/VR Embedded Website Application for Steel-Based Products, Nilgiri College Summit, Apr 2025
+\sect{Awards and Leadership}
+\textbf{Winner}, Hackstronauts 24-Hour Hackathon, SRM University, Chennai\par
+\textbf{Finalist}, SRCAS Hackathon 2.0, Coimbatore\par
+\textbf{Contestant}, XACTITUDE HackFest, Kristu Jayanti College, Bangalore\par
+\textbf{Host}, XILLENCE 2K26 (Soft \& Tech Evaluation Event), Sri Krishna Arts and Science College, Coimbatore\par
+\textbf{Host \& Speaker}, Pizza DAO (Bitcoin Pizza Day), Coimbatore\par
+\textbf{Co-Host}, Team 1 Gaming Night (Avalanche Chain), Seasons 1 \& 2, Coimbatore\par
+\end{document}
